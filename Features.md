@@ -50,8 +50,3 @@ Mythic Codex will use:
 - **State Management:** React Query / SWR
 - **Auth & User Accounts:** Supabase Auth
 
----
-
-## 🔗 See Also:
-- [Architecture.md](architecture.md) – How the project works.
-- [Roadmap.md](roadmap.md) – Future development steps.
