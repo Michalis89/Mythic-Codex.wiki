@@ -2,10 +2,11 @@
 
 ## 🔹 Overview
 - [Home](Home)
+- [Architecture](Architecture)
+- [Roadmap](Roadmap)
 - [Features](Features)
 - [Tech Stack](Tech_Stack)
-- [Roadmap](Roadmap)
-- [Architecture](Architecture)
+
 
 ## ⚔️ Development
 - [Setup & Installation](Setup)
