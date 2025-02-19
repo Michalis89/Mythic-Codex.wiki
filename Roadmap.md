@@ -105,8 +105,3 @@
 - 📅 Plan for Phase 2 development.
 
 ---
-
-🔗 **Related Documentation:**
-
-- [Features.md](features.md) - Core features breakdown.
-- [Architecture.md](architecture.md) - System design & database structure.
