@@ -120,7 +120,3 @@ CREATE TABLE combats (
 🚀 Expand database structure for party & combat tracking.
 
 ---
-
-🔗 **Related Documentation:**
-- [Roadmap.md](roadmap.md) - Development phases & features.
-- [Tech_Stack.md](tech_stack.md) - Technology choices & reasoning.
