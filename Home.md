@@ -2,9 +2,9 @@
 This wiki serves as the documentation hub for Mythic Codex, a D&D character builder and campaign management tool.
 
 ## 📖 Navigation:
-- [Architecture](https://github.com/your-repo/wiki/Architecture)
-- [Roadmap](https://github.com/your-repo/wiki/Roadmap)
-- [Features](https://github.com/your-repo/wiki/Features)
-- [Tech Stack](https://github.com/your-repo/wiki/Tech-Stack)
+- [Architecture](https://github.com/Michalis89/Mythic-Codex/wiki/Architecture)
+- [Roadmap](https://github.com/Michalis89/Mythic-Codex/wiki/Roadmap)
+- [Features](https://github.com/Michalis89/Mythic-Codex/wiki/Features)
+- [Tech Stack](https://github.com/Michalis89/Mythic-Codex/wiki/Tech-Stack)
 
 
