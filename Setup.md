@@ -2,8 +2,8 @@
 
 ## 📌 Prerequisites
 Ensure you have the following installed:
-- [[Node.js](https://nodejs.org/)](https://nodejs.org/)
-- [[Git](https://git-scm.com/)](https://git-scm.com/)
+- [[Node.js](https://nodejs.org/)]
+- [[Git](https://git-scm.com/)]
 - A package manager (**npm** or **yarn**)
 
 ## 🔧 Clone the Repository
