@@ -16,4 +16,5 @@
 
 ## 🔗 Useful Links
 - [GitHub Repository](https://github.com/Michalis89/mythic-codex)
+- [Join our Discord!](https://discord.gg/invite/dKPzkSBmQs)
 - [Issues & Feature Requests](https://github.com/Michalis89/mythic-codex/issues)
